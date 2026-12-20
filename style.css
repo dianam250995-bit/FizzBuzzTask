@@ -1,0 +1,322 @@
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #292447;
+}
+
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #6c63a8;
+    color: white;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    color: #e9e5ff;
+}
+
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* Game settings */
+
+.controls {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.controls h2,
+.results h2 {
+    margin-top: 0;
+    color: #514887;
+}
+
+.input-group {
+    display: inline-block;
+    width: 23%;
+    margin-right: 1%;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d5d0ed;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+
+/* Buttons */
+
+.buttons {
+    margin-top: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    background-color: #6c63a8;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #514887;
+}
+
+#clear {
+    background-color: #e7e4f2;
+    color: #514887;
+}
+
+#clear:hover {
+    background-color: #d5d0ed;
+}
+
+
+/* Statistics */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.stat-card h3 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.stat-card p {
+    margin: 8px 0;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.fizz-stat {
+    color: #3285c7;
+    background-color: #e4f2ff;
+}
+
+.buzz-stat {
+    color: #27966c;
+    background-color: #e1f7ed;
+}
+
+.fizzbuzz-stat {
+    color: #9665c8;
+    background-color: #f0e5ff;
+}
+
+.normal-stat {
+    color: #686477;
+    background-color: #ebeaf0;
+}
+
+
+/* Generated number cards */
+
+.results {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.number-container {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 10px;
+}
+
+.number-container div {
+    height: 85px;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    position: relative;
+}
+
+
+/* Four different number classes */
+
+.normal {
+    background-color: #f0eff5;
+    color: #514d60;
+}
+
+.fizz {
+    background-color: #dceeff;
+    color: #2877b5;
+}
+
+.buzz {
+    background-color: #d9f5e8;
+    color: #21865e;
+}
+
+.fizzbuzz {
+    background-color: #eadcff;
+    color: #8751bd;
+}
+
+
+/* Hide FizzBuzz words but keep them in the HTML text */
+
+.hidden-text {
+    position: absolute;
+    left: -10000px;
+}
+
+
+/* Pokemon images */
+
+.pokemon-icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Bring both Pokemon closer together */
+
+.fizzbuzz {
+    gap: 0;
+}
+
+.fizzbuzz .pokemon-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.fizzbuzz .pokemon-icon + .pokemon-icon {
+    margin-left: -10px;
+}
+
+/* Footer */
+
+.footerstripe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.footerstripe img {
+    width: 60%;
+    max-width: 680px;
+    height: auto;
+    display: block;
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .footerstripe img {
+        width: 75%;
+    }
+}
+
+/* Phones */
+@media (max-width: 576px) {
+    .footerstripe img {
+        width: 95%;
+    }
+}
+
+/* Tablet layout */
+
+@media screen and (max-width: 900px) {
+
+    .number-container {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .input-group {
+        width: 48%;
+    }
+
+}
+
+
+/* Mobile layout */
+
+@media screen and (max-width: 550px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    .input-group {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .statistics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .number-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+}

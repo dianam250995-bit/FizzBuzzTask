@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokemon FizzBuzz Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🤍Pokemon FizzBuzz Challenge🤍</h1>
+    </header>
+
+    <main>
+
+        <!-- Game settings -->
+
+        <section class="controls">
+
+            <h2>Game Settings</h2>
+
+            <div class="input-group">
+                <label for="start">Starting Value</label>
+                <input type="number" id="start" value="1" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="end">Ending Value</label>
+                <input type="number" id="end" value="100" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="fizz">Fizz Value (Bulbasaur)
+                </label>
+                <input type="number" id="fizz" value="3" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="buzz">Buzz Value (Pikachu)</label>
+                <input type="number" id="buzz" value="5" min="1">
+            </div>
+
+            <div class="buttons">
+                <button id="generate">Generate Numbers</button>
+                <button id="clear">Clear All</button>
+            </div>
+
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="statistics">
+
+            <div class="stat-card fizz-stat">
+                <h3>Bulbasaur</h3>
+                <p id="fizzCount">0</p>
+            </div>
+
+            <div class="stat-card buzz-stat">
+                <h3>Pikachu</h3>
+                <p id="buzzCount">0</p>
+            </div>
+
+            <div class="stat-card fizzbuzz-stat">
+                <h3> Pokemon </h3>
+                <p id="fizzBuzzCount">0</p>
+            </div>
+
+            <div class="stat-card normal-stat">
+                <h3>Normal Numbers</h3>
+                <p id="normalCount">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Generated numbers -->
+
+        <section class="results">
+
+            <h2>Collect Them All!</h2>
+
+            <div id="number-container" class="number-container">
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+    <div class="footerstripe">
+        <img src="https://in.portal-pokemon.com/special/pokemonrun_carnival/assets/img/footer_img_sp.png"
+             alt="Pokemon characters">
+    </div>
+</footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
